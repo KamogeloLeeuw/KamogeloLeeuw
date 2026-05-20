@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Kamo
 
-<!--
-**KamogeloLeeuw/KamogeloLeeuw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Systems Development student at Boston City Campus (NQF Level 6), based in Pretoria. I'm building towards a career in data engineering.
 
-Here are some ideas to get you started:
+## Skills I'm building
+- SQL
+- Python (pandas, python-dotenv)
+- Microsoft Azure (AZ-900 in progress)
+- Power BI
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently learning
+Phase 1 of my 12-month data engineering roadmap:
+- Git & Github
+- Terminal
+- VS Code
+- Python fundamentals
+
+## Projects
+- https://github.com/KamogeloLeeuw/data-engineering-journey.git
+- My learning log and practice scripts
+
+## Goals for 2026
+- Complete Azure AZ-900 and DP-900 certifications
+- Build 3 end-to-end data pipeline projects
+- Land a junior data analyst or BI developer role
+
+## Contact
+- Based in Pretoria, South Africa
+- Open to junior data and BI roles from late 2026
