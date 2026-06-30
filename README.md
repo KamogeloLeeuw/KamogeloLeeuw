@@ -1,24 +1,22 @@
-# Hi, I'm Kamo
+# Hi, I'm Kamogelo
 
 I'm a final-year Systems Development student at Boston City Campus (NQF Level 6), based in Pretoria. I'm building towards a career in data engineering.
 
+
 ## Skills I'm building
-- SQL
+- SQL (PostgreSQL — joins, aggregates, subqueries)
 - Python (pandas, python-dotenv)
 - Microsoft Azure (AZ-900 in progress)
 - Power BI
 - Git & GitHub
 
 ## Currently learning
-Phase 1 of my 12-month data engineering roadmap:
-- Git & Github
-- Terminal
-- VS Code
-- Python fundamentals
+Month 1 of my 6-month job-readiness roadmap:
+- SQL: GROUP BY, aggregates, JOINS (Week 3)
+- Building a multi-table relational database (employees, departments, projects)
 
 ## Projects
-- https://github.com/KamogeloLeeuw/data-engineering-journey.git
-- My learning log and practice scripts
+- [data-engineering-journey](https://github.com/KamogeloLeeuw/data-engineering-journey) — my learning log, SQL practice, and scripts
 
 ## Goals for 2026
 - Complete Azure AZ-900 and DP-900 certifications
